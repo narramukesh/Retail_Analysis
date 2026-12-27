@@ -1,0 +1,6 @@
+jupiterlab
+ipykernel
+pandas
+numpy
+seaborn
+matplotlib
